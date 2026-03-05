@@ -1,0 +1,28 @@
+{
+  "app": {
+    "name": "Forsaken",
+    "description": "Gothic/shoegaze band from Liverpool releasing new single Haunted By You",
+    "audience": "Alternative music fans, darkwave, shoegaze, dreampop",
+    "problem": "Need to promote new single release on March 2nd",
+    "differentiator": "Dark, ethereal, atmospheric sound - unique in the UK scene",
+    "category": "music"
+  },
+  "imageGen": {
+    "provider": "openai",
+    "apiKey": "sk-proj-NxQG4oK6m3BLqyO6V9iO4fR1P5v7iI5uY3t5f1p2a4",
+    "model": "gpt-image-1.5"
+  },
+  "postiz": {
+    "apiKey": "9d111cb2bd710cad6ec4d0cf94a30cdac909591e06ced180a273e2c8f47271ba",
+    "integrationIds": {
+      "tiktok": "cmm87c9m600yvry0yg74kxlbc"
+    }
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  }
+}
